@@ -16,4 +16,4 @@ From this folder: `python3 -m http.server 8080`, then open http://localhost:8080
 - **Contact email:** `jimjambamslam@gmail.com` is temporary. Search the project for it and replace every occurrence (11 in index.html) with the dedicated address.
 - **VAT:** prices are shown exactly as agreed, with no VAT wording. Confirm the presentation before launch.
 - Add a social share image (`og:image`), privacy policy and terms.
-- Check licences: the About background photo (free stock site) and the Plus Jakarta Sans font (OFL).
+
